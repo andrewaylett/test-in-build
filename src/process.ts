@@ -98,7 +98,7 @@ async function toSpawnSuccessfully(
                         `${this.utils.RECEIVED_COLOR(
                             'received',
                         )} value indicates process ${status}`,
-                        `Exit code: ${code}, signal: ${signal}`,
+                        `Exit code: ${String(code)}, signal: ${String(signal)}`,
                     ),
             });
         });
