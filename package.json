@@ -42,7 +42,7 @@
     "extend-expect": "^3"
   },
   "devDependencies": {
-    "@tsconfig/node20": "20.1.0",
+    "@tsconfig/node20": "20.1.11",
     "@types/node": "26.6.12",
     "downgrade-build": "1.0.0",
     "eslint": "8.57.1",
