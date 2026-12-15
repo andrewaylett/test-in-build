@@ -36,11 +36,7 @@ import { test } from 'node:test';
 import { spawn } from 'node:child_process';
 import os from 'node:os';
 
-import { expect } from './expect.js';
-
-import type { Expect } from './expect.js';
-
-export type { Expect } from './expect.js';
+import { expect, type Expect } from './expect.js';
 
 export interface TestDetails {
     name: string;
@@ -209,3 +205,6 @@ export async function testBuild(
         await Promise.all(tests);
     });
 }
+
+// eslint-disable-next-line no-duplicate-imports -- conflicts with unicorn/prefer-export-from
+export { type Expect } from './expect.js';

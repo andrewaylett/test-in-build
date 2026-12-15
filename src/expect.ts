@@ -14,13 +14,10 @@
  * limitations under the License.
  */
 
-import { extend, ExtendedExpect, type MatchersFor } from 'extend-expect';
+import { extend, type ExtendedExpect, type MatchersFor } from 'extend-expect';
 
-import { fileMatchers } from './file.js';
-import { processMatchers } from './process.js';
-
-import type { FileMatchers } from './file.js';
-import type { ProcessMatchers } from './process.js';
+import { fileMatchers, type FileMatchers } from './file.js';
+import { processMatchers, type ProcessMatchers } from './process.js';
 
 interface CoreExtensions extends FileMatchers, ProcessMatchers {}
 

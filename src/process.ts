@@ -14,12 +14,12 @@
  * limitations under the License.
  */
 
-import { ChildProcess } from 'child_process';
+import { ChildProcess } from 'node:child_process';
 
-import type {
-    AsyncExpectationResult,
-    MatcherContext,
-    MatchersFor,
+import {
+    type AsyncExpectationResult,
+    type MatcherContext,
+    type MatchersFor,
 } from 'extend-expect';
 
 async function toSpawnSuccessfully(
@@ -33,9 +33,9 @@ async function toSpawnSuccessfully(
         promise: this.promise,
     };
 
-    if (typeof expected !== 'undefined' && typeof expected !== 'boolean') {
+    if (expected !== undefined && typeof expected !== 'boolean') {
         // Prepend maybe not only for backward compatibility.
-        throw new Error(
+        throw new TypeError(
             this.utils.matcherErrorMessage(
                 this.utils.matcherHint(
                     'toSpawnSuccessfully',
