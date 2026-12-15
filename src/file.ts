@@ -16,10 +16,10 @@
 
 import { stat } from 'node:fs/promises';
 
-import type {
-    MatchersFor,
-    MatcherContext,
-    AsyncExpectationResult,
+import {
+    type MatchersFor,
+    type MatcherContext,
+    type AsyncExpectationResult,
 } from 'extend-expect';
 
 async function isAFile(
@@ -70,7 +70,7 @@ async function isAFile(
                     this.utils.printReceived(received),
                 ),
         };
-    } catch (e) {
+    } catch {
         return {
             pass: false,
             message: (): string =>
@@ -134,7 +134,7 @@ async function isADirectory(
                     this.utils.printReceived(received),
                 ),
         };
-    } catch (e) {
+    } catch {
         return {
             pass: false,
             message: (): string =>
